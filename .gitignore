@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.zip
+data/
+photos/
+*.jpg
+*.png
